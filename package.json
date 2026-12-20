@@ -1,0 +1,13 @@
+{
+  "name": "h8-replace",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "src/client.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "request": "2.88.2"
+  }
+}
