@@ -1,0 +1,17 @@
+{
+  "name": "h5-two-migrations",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --testPathPattern test/"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
