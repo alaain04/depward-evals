@@ -1,0 +1,16 @@
+{
+  "name": "h7-introduced",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "src/rates.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "axios": "0.21.4"
+  },
+  "overrides": {
+    "form-data@4": "4.0.0"
+  }
+}
