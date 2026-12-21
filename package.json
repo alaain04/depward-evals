@@ -1,0 +1,9 @@
+{
+  "name": "misi-e2e-validation-cve-direct",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.11"
+  }
+}
