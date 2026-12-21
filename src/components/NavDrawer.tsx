@@ -10,7 +10,7 @@ import {
   Drawer,
   List,
   Divider,
-  ListItem,
+  ListItemButton,
   ListItemIcon,
   ListItemText,
   Grid,
@@ -117,8 +117,7 @@ export const mainListItems = (
   showTemporaryDrawer: Boolean
 ) => (
   <div>
-    <ListItem
-      button
+    <ListItemButton
       // @ts-ignore
       onClick={() => showTemporaryDrawer && toggleDrawer()}
       component={RouterLink}
@@ -129,9 +128,8 @@ export const mainListItems = (
         <HomeIcon />
       </ListItemIcon>
       <ListItemText primary="Home" />
-    </ListItem>
-    <ListItem
-      button
+    </ListItemButton>
+    <ListItemButton
       // @ts-ignore
       onClick={() => showTemporaryDrawer && toggleDrawer()}
       component={RouterLink}
@@ -142,9 +140,8 @@ export const mainListItems = (
         <PersonIcon />
       </ListItemIcon>
       <ListItemText primary="My Account" />
-    </ListItem>
-    <ListItem
-      button
+    </ListItemButton>
+    <ListItemButton
       // @ts-ignore
       onClick={() => showTemporaryDrawer && toggleDrawer()}
       component={RouterLink}
@@ -155,9 +152,8 @@ export const mainListItems = (
         <AccountBalanceIcon />
       </ListItemIcon>
       <ListItemText primary="Bank Accounts" />
-    </ListItem>
-    <ListItem
-      button
+    </ListItemButton>
+    <ListItemButton
       // @ts-ignore
       onClick={() => showTemporaryDrawer && toggleDrawer()}
       component={RouterLink}
@@ -168,18 +164,18 @@ export const mainListItems = (
         <NotificationsIcon />
       </ListItemIcon>
       <ListItemText primary="Notifications" />
-    </ListItem>
+    </ListItemButton>
   </div>
 );
 
 export const secondaryListItems = (signOutPending: Function) => (
   <div>
-    <ListItem button onClick={() => signOutPending()} data-test="sidenav-signout">
+    <ListItemButton onClick={() => signOutPending()} data-test="sidenav-signout">
       <ListItemIcon>
         <LogoutIcon />
       </ListItemIcon>
       <ListItemText primary="Logout" />
-    </ListItem>
+    </ListItemButton>
   </div>
 );
 
@@ -212,7 +208,9 @@ const NavDrawer: React.FC<Props> = ({
       }}
       open={drawerOpen}
       ModalProps={{
-        onBackdropClick: () => closeMobileDrawer(),
+        onClose: (_event, reason) => {
+          if (reason === "backdropClick") closeMobileDrawer();
+        },
         closeAfterTransition: showTemporaryDrawer,
       }}
     >

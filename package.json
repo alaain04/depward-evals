@@ -21,9 +21,9 @@
     "@graphql-tools/graphql-file-loader": "7.5.17",
     "@graphql-tools/load": "7.8.14",
     "@matheusluizn/react-google-login": "^5.1.6",
-    "@mui/icons-material": "^5.15.12",
+    "@mui/icons-material": "^6.5.0",
     "@mui/lab": "^5.0.0-alpha.167",
-    "@mui/material": "^5.15.12",
+    "@mui/material": "^6.5.0",
     "@okta/jwt-verifier": "^3.0.1",
     "@okta/okta-auth-js": "^7.3.0",
     "@okta/okta-react": "^6.7.0",
@@ -230,5 +230,10 @@
       "json"
     ]
   },
-  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "resolutions": {
+    "@mui/material/react-is": "^18.3.1",
+    "@mui/material/@mui/utils/react-is": "^18.3.1",
+    "@mui/system/@mui/utils/react-is": "^18.3.1"
+  }
 }
